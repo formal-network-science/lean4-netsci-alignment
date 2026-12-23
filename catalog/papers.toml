@@ -42,3 +42,458 @@ title = "Graph kernels"
 [[family]]
 id = 3
 title = "Distances between graphs"
+
+# ---------------------------------------------------------------------------------------------
+# 1. Alignment of networks
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "gold1996"
+family = 1
+order = 1
+authors = "Gold, Rangarajan"
+year = "1996"
+title = "A Graduated Assignment Algorithm for Graph Matching"
+url = "https://doi.org/10.1109/34.491619"
+kind = "theory+algorithm"
+root = "Gold1996"
+status = "todo"
+
+[[paper]]
+id = "cour2007"
+family = 1
+order = 2
+authors = "Cour, Srinivasan, Shi"
+year = "2007"
+title = "Balanced Graph Matching"
+url = "https://doi.org/10.7551/mitpress/7503.003.0044"
+kind = "theory+algorithm"
+root = "Cour2007"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 19 (NeurIPS 2006), pp. 313-320."
+
+[[paper]]
+id = "narayanan2009"
+family = 1
+order = 3
+authors = "Narayanan, Shmatikov"
+year = "2009"
+title = "De-anonymizing Social Networks"
+url = "https://doi.org/10.1109/sp.2009.22"
+kind = "method"
+root = "Narayanan2009"
+status = "todo"
+starred = true
+note = "In the 30th IEEE Symposium on Security and Privacy (S&P 2009), pp. 173-187."
+
+[[paper]]
+id = "zaslavskiy2009"
+family = 1
+order = 4
+authors = "Zaslavskiy, Bach, Vert"
+year = "2009"
+title = "A path following algorithm for the graph matching problem"
+url = "https://doi.org/10.1109/tpami.2008.245"
+kind = "theory+algorithm"
+root = "Zaslavskiy2009"
+status = "todo"
+
+[[paper]]
+id = "bayati2013-message"
+family = 1
+order = 5
+authors = "Bayati, Gleich, Saberi, Wang"
+year = "2013"
+title = "Message-Passing Algorithms for Sparse Network Alignment"
+url = "https://doi.org/10.1145/2435209.2435212"
+kind = "theory+algorithm"
+root = "Bayati2013Message"
+status = "todo"
+
+[[paper]]
+id = "korula2014"
+family = 1
+order = 6
+authors = "Korula, Lattanzi"
+year = "2014"
+title = "An efficient reconciliation algorithm for social networks"
+url = "https://doi.org/10.14778/2732269.2732274"
+kind = "theory+algorithm"
+root = "Korula2014"
+status = "todo"
+
+[[paper]]
+id = "kazemi2015"
+family = 1
+order = 7
+authors = "Kazemi, Hassani, Grossglauser"
+year = "2015"
+title = "Growing a graph matching from a handful of seeds"
+url = "https://doi.org/10.14778/2794367.2794371"
+kind = "theory+algorithm"
+root = "Kazemi2015"
+status = "todo"
+
+[[paper]]
+id = "vogelstein2015"
+family = 1
+order = 8
+authors = "Vogelstein, Conroy, Lyzinski, Podrazik, Kratzer, Harley, Fishkind, Vogelstein, Priebe"
+year = "2015"
+title = "Fast Approximate Quadratic Programming for Graph Matching"
+url = "https://doi.org/10.1371/journal.pone.0121002"
+kind = "theory+algorithm"
+root = "Vogelstein2015"
+status = "todo"
+
+[[paper]]
+id = "lyzinski2016"
+family = 1
+order = 9
+authors = "Lyzinski, Fishkind, Fiori, Vogelstein, Priebe, Sapiro"
+year = "2016"
+title = "Graph Matching: Relax at Your Own Risk"
+url = "https://doi.org/10.1109/tpami.2015.2424894"
+kind = "theory"
+root = "Lyzinski2016"
+status = "todo"
+
+[[paper]]
+id = "final"
+family = 1
+order = 10
+authors = "Zhang, Tong"
+year = "2016"
+title = "FINAL: Fast Attributed Network Alignment"
+url = "https://doi.org/10.1145/2939672.2939766"
+kind = "theory+algorithm"
+root = "Final"
+status = "todo"
+note = "In the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2016), pp. 1345-1354."
+
+[[paper]]
+id = "dym2017"
+family = 1
+order = 11
+authors = "Dym, Maron, Lipman"
+year = "2017"
+title = "DS++: A flexible, scalable and provably tight relaxation for matching problems"
+url = "https://doi.org/10.1145/3130800.3130826"
+kind = "theory+algorithm"
+root = "Dym2017"
+status = "todo"
+
+[[paper]]
+id = "regal"
+family = 1
+order = 12
+short = "REGAL"
+authors = "Heimann, Shen, Safavi, Koutra"
+year = "2018"
+title = "REGAL: Representation Learning-based Graph Alignment"
+url = "https://doi.org/10.1145/3269206.3271788"
+kind = "method"
+root = "Regal"
+status = "todo"
+note = "In the 27th ACM International Conference on Information and Knowledge Management (CIKM 2018), pp. 117-126."
+
+[[paper]]
+id = "nassar2018"
+family = 1
+order = 13
+authors = "Nassar, Veldt, Mohammadi, Grama, Gleich"
+year = "2018"
+title = "Low Rank Spectral Network Alignment"
+url = "https://doi.org/10.1145/3178876.3186128"
+kind = "theory+algorithm"
+root = "Nassar2018"
+status = "todo"
+note = "In the 2018 World Wide Web Conference (WWW 2018), pp. 619-628."
+
+[[paper]]
+id = "chowdhury2019"
+family = 1
+order = 14
+authors = "Chowdhury, Mémoli"
+year = "2019"
+title = "The Gromov–Wasserstein distance between networks and stable network invariants"
+url = "https://doi.org/10.1093/imaiai/iaz026"
+kind = "theory"
+root = "Chowdhury2019"
+status = "todo"
+
+[[paper]]
+id = "fishkind2019"
+family = 1
+order = 15
+authors = "Fishkind, Adali, Patsolic, Meng, Singh, Lyzinski, Priebe"
+year = "2019"
+title = "Seeded graph matching"
+url = "https://doi.org/10.1016/j.patcog.2018.09.014"
+kind = "theory+algorithm"
+root = "Fishkind2019"
+status = "todo"
+
+[[paper]]
+id = "xu2019"
+family = 1
+order = 16
+authors = "Xu, Luo, Zha, Carin"
+year = "2019"
+title = "Gromov-Wasserstein Learning for Graph Matching and Node Embedding"
+url = "https://proceedings.mlr.press/v97/xu19b.html"
+kind = "method"
+root = "Xu2019"
+status = "todo"
+note = "In the 36th International Conference on Machine Learning (ICML 2019), PMLR 97, pp. 6932-6941."
+
+[[paper]]
+id = "feizi2020"
+family = 1
+order = 17
+authors = "Feizi, Quon, Recamonde-Mendoza, Médard, Kellis, Jadbabaie"
+year = "2020"
+title = "Spectral Alignment of Graphs"
+url = "https://doi.org/10.1109/tnse.2019.2913233"
+kind = "theory+algorithm"
+root = "Feizi2020"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 2. Graph kernels
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "kashima2003"
+family = 2
+order = 1
+authors = "Kashima, Tsuda, Inokuchi"
+year = "2003"
+title = "Marginalized kernels between labeled graphs"
+url = "https://cdn.aaai.org/ICML/2003/ICML03-044.pdf"
+kind = "method"
+root = "Kashima2003"
+status = "todo"
+note = "In the 20th International Conference on Machine Learning (ICML 2003), pp. 321-328."
+
+[[paper]]
+id = "smola2003"
+family = 2
+order = 2
+authors = "Smola, Kondor"
+year = "2003"
+title = "Kernels and Regularization on Graphs"
+url = "https://doi.org/10.1007/978-3-540-45167-9_12"
+kind = "theory+method"
+root = "Smola2003"
+status = "todo"
+note = "In Learning Theory and Kernel Machines (COLT/Kernel 2003), Lecture Notes in Computer Science 2777, pp. 144-158."
+
+[[paper]]
+id = "shervashidze2009"
+family = 2
+order = 3
+authors = "Shervashidze, Vishwanathan, Petri, Mehlhorn, Borgwardt"
+year = "2009"
+title = "Efficient graphlet kernels for large graph comparison"
+url = "https://proceedings.mlr.press/v5/shervashidze09a.html"
+kind = "method"
+root = "Shervashidze2009"
+status = "todo"
+note = "In the 12th International Conference on Artificial Intelligence and Statistics (AISTATS 2009), PMLR 5, pp. 488-495."
+
+[[paper]]
+id = "vishwanathan2010"
+family = 2
+order = 4
+authors = "Vishwanathan, Schraudolph, Kondor, Borgwardt"
+year = "2010"
+title = "Graph Kernels"
+url = "https://www.jmlr.org/papers/v11/vishwanathan10a.html"
+kind = "method"
+root = "Vishwanathan2010"
+status = "todo"
+note = "Journal of Machine Learning Research 11 (2010), 1201-1242."
+
+[[paper]]
+id = "shervashidze2011"
+family = 2
+order = 5
+authors = "Shervashidze, Schweitzer, van Leeuwen, Mehlhorn, Borgwardt"
+year = "2011"
+title = "Weisfeiler-Lehman graph kernels"
+url = "https://www.jmlr.org/papers/v12/shervashidze11a.html"
+kind = "method"
+root = "Shervashidze2011"
+status = "todo"
+starred = true
+note = "Journal of Machine Learning Research 12 (2011), 2539-2561."
+
+[[paper]]
+id = "kondor2016"
+family = 2
+order = 6
+authors = "Kondor, Pan"
+year = "2016"
+title = "The Multiscale Laplacian Graph Kernel"
+url = "https://papers.nips.cc/paper_files/paper/2016/hash/6d3a1e06d6a06349436bc054313b648c-Abstract.html"
+kind = "theory+algorithm"
+root = "Kondor2016"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 29 (NeurIPS 2016)."
+
+[[paper]]
+id = "kriege2016"
+family = 2
+order = 7
+authors = "Kriege, Giscard, Wilson"
+year = "2016"
+title = "On Valid Optimal Assignment Kernels and Applications to Graph Classification"
+url = "https://papers.nips.cc/paper_files/paper/2016/hash/0efe32849d230d7f53049ddc4a4b0c60-Abstract.html"
+kind = "theory"
+root = "Kriege2016"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 29 (NeurIPS 2016)."
+
+[[paper]]
+id = "kriege2018"
+family = 2
+order = 8
+authors = "Kriege, Morris, Rey, Sohler"
+year = "2018"
+title = "A Property Testing Framework for the Theoretical Expressivity of Graph Kernels"
+url = "https://doi.org/10.24963/ijcai.2018/325"
+kind = "theory"
+root = "Kriege2018"
+status = "todo"
+note = "In the 27th International Joint Conference on Artificial Intelligence (IJCAI 2018), pp. 2348-2354."
+
+[[paper]]
+id = "du2019"
+family = 2
+order = 9
+authors = "Du, Hou, Póczos, Salakhutdinov, Wang, Xu"
+year = "2019"
+title = "Graph Neural Tangent Kernel: Fusing Graph Neural Networks with Graph Kernels"
+url = "https://papers.nips.cc/paper_files/paper/2019/hash/663fd3c5144fd10bd5ca6611a9a5b92d-Abstract.html"
+kind = "theory"
+root = "Du2019"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 32 (NeurIPS 2019)."
+
+# ---------------------------------------------------------------------------------------------
+# 3. Distances between graphs
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "blondel2004"
+family = 3
+order = 1
+authors = "Blondel, Gajardo, Heymans, Senellart, Van Dooren"
+year = "2004"
+title = "A Measure of Similarity between Graph Vertices: Applications to Synonym Extraction and Web Searching"
+url = "https://doi.org/10.1137/s0036144502415960"
+kind = "theory"
+root = "Blondel2004"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "zeng2009"
+family = 3
+order = 2
+authors = "Zeng, Tung, Wang, Feng, Zhou"
+year = "2009"
+title = "Comparing stars: on approximating graph edit distance"
+url = "https://doi.org/10.14778/1687627.1687631"
+kind = "theory+algorithm"
+root = "Zeng2009"
+status = "todo"
+
+[[paper]]
+id = "koutra2013"
+family = 3
+order = 3
+authors = "Koutra, Vogelstein, Faloutsos"
+year = "2013"
+title = "DeltaCon: A Principled Massive-Graph Similarity Function"
+url = "https://doi.org/10.1137/1.9781611972832.18"
+kind = "theory+algorithm"
+root = "Koutra2013"
+status = "todo"
+note = "In the 2013 SIAM International Conference on Data Mining (SDM 2013), pp. 162-170."
+
+[[paper]]
+id = "de-domenico2016"
+family = 3
+order = 4
+authors = "De Domenico, Biamonte"
+year = "2016"
+title = "Spectral Entropies as Information-Theoretic Tools for Complex Network Comparison"
+url = "https://doi.org/10.1103/PhysRevX.6.041062"
+kind = "theory"
+root = "DeDomenico2016"
+status = "todo"
+
+[[paper]]
+id = "bento2018"
+family = 3
+order = 5
+authors = "Bento, Ioannidis"
+year = "2018"
+title = "A Family of Tractable Graph Distances"
+url = "https://doi.org/10.1137/1.9781611975321.38"
+kind = "theory"
+root = "Bento2018"
+status = "todo"
+note = "In the 2018 SIAM International Conference on Data Mining (SDM 2018), pp. 333-341."
+
+[[paper]]
+id = "grohe2018"
+family = 3
+order = 6
+authors = "Grohe, Rattan, Woeginger"
+year = "2018"
+title = "Graph Similarity and Approximate Isomorphism"
+url = "https://doi.org/10.4230/LIPIcs.MFCS.2018.20"
+kind = "theory"
+root = "Grohe2018"
+status = "todo"
+note = "In the 43rd International Symposium on Mathematical Foundations of Computer Science (MFCS 2018), LIPIcs 117, 20."
+
+[[paper]]
+id = "monnig2018"
+family = 3
+order = 7
+authors = "Monnig, Meyer"
+year = "2018"
+title = "The resistance perturbation distance: A metric for the analysis of dynamic networks"
+url = "https://doi.org/10.1016/j.dam.2017.10.007"
+kind = "theory"
+root = "Monnig2018"
+status = "todo"
+
+[[paper]]
+id = "tsitsulin2018"
+family = 3
+order = 8
+authors = "Tsitsulin, Mottin, Karras, Bronstein, Müller"
+year = "2018"
+title = "NetLSD: Hearing the Shape of a Graph"
+url = "https://doi.org/10.1145/3219819.3219991"
+kind = "method"
+root = "Tsitsulin2018"
+status = "todo"
+note = "In the 24th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD 2018), pp. 2347-2356."
+
+[[paper]]
+id = "bagrow2019"
+family = 3
+order = 9
+authors = "Bagrow, Bollt"
+year = "2019"
+title = "An information-theoretic, all-scales approach to comparing networks"
+url = "https://doi.org/10.1007/s41109-019-0156-x"
+kind = "method"
+root = "Bagrow2019"
+status = "todo"
