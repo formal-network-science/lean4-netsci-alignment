@@ -27,10 +27,10 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Alignment of networks](#1-alignment-of-networks) | 17 | 0 | 0 | 0 | 17 |
-| [2. Graph kernels](#2-graph-kernels) | 9 | 0 | 0 | 0 | 9 |
-| [3. Distances between graphs](#3-distances-between-graphs) | 9 | 0 | 0 | 0 | 9 |
-| **All** | **35** | **0** | **0** | **0** | **35** |
+| [1. Alignment of networks](#1-alignment-of-networks) | 19 | 0 | 0 | 0 | 19 |
+| [2. Graph kernels](#2-graph-kernels) | 11 | 0 | 0 | 0 | 11 |
+| [3. Distances between graphs](#3-distances-between-graphs) | 13 | 0 | 0 | 0 | 13 |
+| **All** | **43** | **0** | **0** | **0** | **43** |
 
 <!-- END catalog:summary -->
 
@@ -49,6 +49,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Alignment of networks
 
+- [ ] ★ Umeyama (1988), [An eigendecomposition approach to weighted graph matching problems](https://doi.org/10.1109/34.6778)
 - [ ] Gold, Rangarajan (1996), [A Graduated Assignment Algorithm for Graph Matching](https://doi.org/10.1109/34.491619)
 - [ ] Cour, Srinivasan, Shi (2007), [Balanced Graph Matching](https://doi.org/10.7551/mitpress/7503.003.0044)
 - [ ] ★ Narayanan, Shmatikov (2009), [De-anonymizing Social Networks](https://doi.org/10.1109/sp.2009.22)
@@ -57,6 +58,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Korula, Lattanzi (2014), [An efficient reconciliation algorithm for social networks](https://doi.org/10.14778/2732269.2732274)
 - [ ] Kazemi, Hassani, Grossglauser (2015), [Growing a graph matching from a handful of seeds](https://doi.org/10.14778/2794367.2794371)
 - [ ] Vogelstein, Conroy, Lyzinski, Podrazik, Kratzer, Harley, Fishkind, Vogelstein, Priebe (2015), [Fast Approximate Quadratic Programming for Graph Matching](https://doi.org/10.1371/journal.pone.0121002)
+- [ ] Aflalo, Bronstein, Kimmel (2015), [On convex relaxation of graph isomorphism](https://doi.org/10.1073/pnas.1401651112)
 - [ ] Lyzinski, Fishkind, Fiori, Vogelstein, Priebe, Sapiro (2016), [Graph Matching: Relax at Your Own Risk](https://doi.org/10.1109/tpami.2015.2424894)
 - [ ] Zhang, Tong (2016), [FINAL: Fast Attributed Network Alignment](https://doi.org/10.1145/2939672.2939766)
 - [ ] Dym, Maron, Lipman (2017), [DS++: A flexible, scalable and provably tight relaxation for matching problems](https://doi.org/10.1145/3130800.3130826)
@@ -71,6 +73,8 @@ The starred papers (★) are a shorter route through the field.
 
 - [ ] Kashima, Tsuda, Inokuchi (2003), [Marginalized kernels between labeled graphs](https://cdn.aaai.org/ICML/2003/ICML03-044.pdf)
 - [ ] Smola, Kondor (2003), [Kernels and Regularization on Graphs](https://doi.org/10.1007/978-3-540-45167-9_12)
+- [ ] Gärtner, Flach, Wrobel (2003), [On Graph Kernels: Hardness Results and Efficient Alternatives](https://doi.org/10.1007/978-3-540-45167-9_11)
+- [ ] Borgwardt, Kriegel (2005), [Shortest-Path Kernels on Graphs](https://doi.org/10.1109/icdm.2005.132)
 - [ ] Shervashidze, Vishwanathan, Petri, Mehlhorn, Borgwardt (2009), [Efficient graphlet kernels for large graph comparison](https://proceedings.mlr.press/v5/shervashidze09a.html)
 - [ ] Vishwanathan, Schraudolph, Kondor, Borgwardt (2010), [Graph Kernels](https://www.jmlr.org/papers/v11/vishwanathan10a.html)
 - [ ] ★ Shervashidze, Schweitzer, van Leeuwen, Mehlhorn, Borgwardt (2011), [Weisfeiler-Lehman graph kernels](https://www.jmlr.org/papers/v12/shervashidze11a.html)
@@ -81,7 +85,11 @@ The starred papers (★) are a shorter route through the field.
 
 ### 3. Distances between graphs
 
+- [ ] Sanfeliu, Fu (1983), [A distance measure between attributed relational graphs for pattern recognition](https://doi.org/10.1109/tsmc.1983.6313167)
+- [ ] Bunke (1997), [On a relation between graph edit distance and maximum common subgraph](https://doi.org/10.1016/s0167-8655(97)00060-3)
+- [ ] Bunke, Shearer (1998), [A graph distance metric based on the maximal common subgraph](https://doi.org/10.1016/s0167-8655(97)00179-7)
 - [ ] ★ Blondel, Gajardo, Heymans, Senellart, Van Dooren (2004), [A Measure of Similarity between Graph Vertices: Applications to Synonym Extraction and Web Searching](https://doi.org/10.1137/s0036144502415960)
+- [ ] Zager, Verghese (2008), [Graph similarity scoring and matching](https://doi.org/10.1016/j.aml.2007.01.006)
 - [ ] Zeng, Tung, Wang, Feng, Zhou (2009), [Comparing stars: on approximating graph edit distance](https://doi.org/10.14778/1687627.1687631)
 - [ ] Koutra, Vogelstein, Faloutsos (2013), [DeltaCon: A Principled Massive-Graph Similarity Function](https://doi.org/10.1137/1.9781611972832.18)
 - [ ] De Domenico, Biamonte (2016), [Spectral Entropies as Information-Theoretic Tools for Complex Network Comparison](https://doi.org/10.1103/PhysRevX.6.041062)
