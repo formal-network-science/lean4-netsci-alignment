@@ -3,7 +3,7 @@
 [![CI](https://github.com/formal-network-science/lean4-netsci-alignment/actions/workflows/ci.yml/badge.svg)](https://github.com/formal-network-science/lean4-netsci-alignment/actions/workflows/ci.yml)
 
 Lean 4 formalizations of papers on network alignment and comparison: the methods that match the
-vertices of two networks, and the kernels that compare graphs.
+vertices of two networks, and the kernels and the distances that compare graphs.
 
 This repository is a hub of methods in the collection rooted at
 [lean4-netsci](https://github.com/formal-network-science/lean4-netsci). It holds the library
@@ -29,6 +29,7 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Alignment of networks](#1-alignment-of-networks) | 0 | 0 | 0 | 0 | 0 |
 | [2. Graph kernels](#2-graph-kernels) | 0 | 0 | 0 | 0 | 0 |
+| [3. Distances between graphs](#3-distances-between-graphs) | 0 | 0 | 0 | 0 | 0 |
 | **All** | **0** | **0** | **0** | **0** | **0** |
 
 <!-- END catalog:summary -->
@@ -48,6 +49,9 @@ the isomorphism of graphs is in
 
 
 ### 2. Graph kernels
+
+
+### 3. Distances between graphs
 
 <!-- END catalog:papers -->
 
