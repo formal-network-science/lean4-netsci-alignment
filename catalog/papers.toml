@@ -57,7 +57,8 @@ title = "An eigendecomposition approach to weighted graph matching problems"
 url = "https://doi.org/10.1109/34.6778"
 kind = "theory+algorithm"
 root = "Umeyama1988"
-status = "todo"
+status = "formalized"
+commit = "e29411c49bc4f6f6f2ee6db302614a64e23dd6e8"
 starred = true
 
 [[paper]]
