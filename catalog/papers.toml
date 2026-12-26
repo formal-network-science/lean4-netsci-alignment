@@ -58,7 +58,7 @@ url = "https://doi.org/10.1109/34.6778"
 kind = "theory+algorithm"
 root = "Umeyama1988"
 status = "formalized"
-commit = "51e3820fdd9d8c86b9ac64ef2e6ef7dd53f7b4b6"
+commit = "dba0d02480f663fa3201cb5c1b6b8d50f5375400"
 starred = true
 
 [[paper]]
